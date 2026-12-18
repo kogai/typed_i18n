@@ -2,10 +2,10 @@
 # yarn lockfile v1
 
 
-flow-bin@0.126.1:
-  version "0.126.1"
-  resolved "https://registry.yarnpkg.com/flow-bin/-/flow-bin-0.126.1.tgz#2726595e1891dc35b379b5994627432df4ead52c"
-  integrity sha512-RI05x7rVzruRVJQN3M4vLEjZMwUHJKhGz9FmL8HN7WiSo66/131EyJS6Vo8PkKyM2pgT9GRWfGP/tXlqS54XUg==
+flow-bin@0.348.0:
+  version "0.348.0"
+  resolved "https://registry.yarnpkg.com/flow-bin/-/flow-bin-0.348.0.tgz#11716e7db2a78fa5b4526d46784fa70b6706cf19"
+  integrity sha512-GfY6HC5S65W2ur+FtcEygi4VRKfOi0HNqw5wIhCSKpn6U5Mt47nD2EaOppKp6kYBEdxHWMuOGOaWkuplrNMitw==
 
 typescript@5.9.3:
   version "5.9.3"
